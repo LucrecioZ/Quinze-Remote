@@ -1,0 +1,10 @@
+#include <windows.h>
+
+#define IDR_INSTALLER 101
+#define IDI_APP 102
+
+IDR_INSTALLER RCDATA "..\\dist\\QuinzeRemote-Setup-Internal.exe"
+
+1 24 "installer-bootstrap\\app.manifest"
+
+IDI_APP ICON "..\\res\\icon.ico"

@@ -106,6 +106,7 @@ def parse_rc_features(feature):
 
 def make_parser():
     parser = argparse.ArgumentParser(description='Build script.')
+
     parser.add_argument(
         '-f',
         '--feature',
@@ -115,14 +116,27 @@ def make_parser():
         nargs='+',
         default='',
         help='Integrate features, windows only.'
-             'Available: [Not used for now]. Special value is "ALL" and empty "". Default is empty.')
-    parser.add_argument('--flutter', action='store_true',
-                        help='Build flutter package', default=False)
+             'Available: [Not used for now]. Special value is "ALL" and empty "". Default is empty.'
+    )
+
+    parser.add_argument(
+        '--flutter',
+        action='store_true',
+        help='Build flutter package',
+        default=False
+    )
+
+    parser.add_argument(
+        '--host',
+        action='store_true',
+        help='Build Quinze Remote Host edition'
+    )
     parser.add_argument(
         '--hwcodec',
         action='store_true',
         help='Enable feature hwcodec' + (
-            '' if windows or osx else ', need libva-dev.')
+            '' if windows or osx else ', need libva-dev.'
+        )
     )
     parser.add_argument(
         '--vram',
@@ -320,6 +334,8 @@ def get_features(args):
         features.append('vram')
     if args.flutter:
         features.append('flutter')
+    if args.host:
+        features.append('host')
     if args.unix_file_copy_paste:
         features.append('unix-file-copy-paste')
     if args.drm:
@@ -990,12 +1006,16 @@ def build_flutter_windows(version, features, skip_portable_pack):
     else:
         os.rename('./target/release/rustdesk-portable-packer.exe',
                   './rustdesk_portable.exe')
-    print(
-        f'output location: {os.path.abspath(os.curdir)}/rustdesk_portable.exe')
-    os.rename('./rustdesk_portable.exe', f'./rustdesk-{version}-install.exe')
-    print(
-        f'output location: {os.path.abspath(os.curdir)}/rustdesk-{version}-install.exe')
 
+    if 'host' in features:
+        output_name = './Quinze Remote.exe'
+    else:
+        output_name = f'./rustdesk-{version}-install.exe'
+
+    os.replace('./rustdesk_portable.exe', output_name)
+
+    print(
+        f'output location: {os.path.abspath(output_name)}')
 
 def main():
     global skip_cargo

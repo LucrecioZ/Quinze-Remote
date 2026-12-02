@@ -55,6 +55,45 @@ fn initialize(app_dir: &str, custom_client_config: &str) {
     } else {
         crate::read_custom_client(custom_client_config);
     }
+    #[cfg(feature = "host")]
+    {
+        // Mantém a edição Host configurada para receber conexões.
+        config::HARD_SETTINGS
+            .write()
+            .unwrap()
+            .insert("conn-type".to_owned(), "incoming".to_owned());
+
+    // Define as permissões iniciais como ativadas.
+     let mut default_settings = config::DEFAULT_SETTINGS.write().unwrap();
+
+         for key in [
+             keys::OPTION_ENABLE_KEYBOARD,
+             keys::OPTION_ENABLE_REMOTE_PRINTER,
+             keys::OPTION_ENABLE_CLIPBOARD,
+             keys::OPTION_ENABLE_FILE_TRANSFER,
+             keys::OPTION_ENABLE_AUDIO,
+             keys::OPTION_ENABLE_CAMERA,
+             keys::OPTION_ENABLE_TERMINAL,
+             keys::OPTION_ENABLE_TUNNEL,
+             keys::OPTION_ENABLE_REMOTE_RESTART,
+             keys::OPTION_ENABLE_RECORD_SESSION,
+             keys::OPTION_ENABLE_BLOCK_INPUT,
+             keys::OPTION_ENABLE_PRIVACY_MODE,
+             keys::OPTION_ALLOW_REMOTE_CONFIG_MODIFICATION,
+    ] {
+            default_settings.insert(key.to_owned(), "Y".to_owned());
+    }
+
+    // Deixa os servidores vazios como configuração padrão.
+    for key in [
+        keys::OPTION_CUSTOM_RENDEZVOUS_SERVER,
+        keys::OPTION_RELAY_SERVER,
+        keys::OPTION_API_SERVER,
+        keys::OPTION_KEY,
+    ] {
+        default_settings.insert(key.to_owned(), String::new());
+    }
+    }
     #[cfg(target_os = "android")]
     {
         // flexi_logger can't work when android_logger initialized.

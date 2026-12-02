@@ -60,3 +60,11 @@ flutter/web/
 /third_party/libdrmtap/
 # Local git worktrees
 .worktrees/
+
+# Quinze Remote - generated files
+*.obj
+*.res
+logs/
+libs/portable/app_metadata.toml
+src/flutter_ffi.rs.backup
+installer-bootstrap/manifest-*.xml

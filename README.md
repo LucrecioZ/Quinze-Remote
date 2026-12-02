@@ -1,182 +1,122 @@
-<p align="center">
-  <img src="res/logo-header.svg" alt="RustDesk - Your remote desktop"><br>
-  <a href="#raw-steps-to-build">Build</a> •
-  <a href="#how-to-build-with-docker">Docker</a> •
-  <a href="#file-structure">Structure</a> •
-  <a href="#screenshots">Screenshots</a><br>
-  [<a href="docs/README-UA.md">Українська</a>] | [<a href="docs/README-CS.md">česky</a>] | [<a href="docs/README-ZH.md">中文</a>] | [<a href="docs/README-HU.md">Magyar</a>] | [<a href="docs/README-ES.md">Español</a>] | [<a href="docs/README-FA.md">فارسی</a>] | [<a href="docs/README-FR.md">Français</a>] | [<a href="docs/README-DE.md">Deutsch</a>] | [<a href="docs/README-PL.md">Polski</a>] | [<a href="docs/README-ID.md">Indonesian</a>] | [<a href="docs/README-FI.md">Suomi</a>] | [<a href="docs/README-ML.md">മലയാളം</a>] | [<a href="docs/README-JP.md">日本語</a>] | [<a href="docs/README-NL.md">Nederlands</a>] | [<a href="docs/README-IT.md">Italiano</a>] | [<a href="docs/README-RU.md">Русский</a>] | [<a href="docs/README-PTPT.md">Português (Portugal)</a>] | [<a href="docs/README-PTBR.md">Português (Brasil)</a>] | [<a href="docs/README-EO.md">Esperanto</a>] | [<a href="docs/README-KR.md">한국어</a>] | [<a href="docs/README-AR.md">العربي</a>] | [<a href="docs/README-VN.md">Tiếng Việt</a>] | [<a href="docs/README-DA.md">Dansk</a>] | [<a href="docs/README-GR.md">Ελληνικά</a>] | [<a href="docs/README-TR.md">Türkçe</a>] | [<a href="docs/README-NO.md">Norsk</a>] | [<a href="docs/README-RO.md">Română</a>] | [<a href="docs/README-KA.md">ქართული</a>]<br>
-  <b>We need your help to translate this README, <a href="https://github.com/rustdesk/rustdesk/tree/master/src/lang">RustDesk UI</a> and <a href="https://github.com/rustdesk/doc.rustdesk.com">RustDesk Doc</a> to your native language</b>
-</p>
+# \<img src="res/icon.png" width="38" align="center" /> Quinze Remote
 
-> [!Caution]
-> **Misuse Disclaimer:** <br>
-> The developers of RustDesk do not condone or support any unethical or illegal use of this software. Misuse, such as unauthorized access, control or invasion of privacy, is strictly against our guidelines. The authors are not responsible for any misuse of the application.
+### Acesso remoto simplificado. Tecnologia e identidade Quinze.
 
+**Quinze Remote** é uma aplicação de acesso remoto desenvolvida a partir do projeto open source [RustDesk](https://github.com/rustdesk/rustdesk), com personalização visual, adaptações funcionais e identidade própria da **Quinze Automação**.
 
-Chat with us: [Discord](https://discord.gg/nDceKgxnkV) | [Twitter](https://twitter.com/rustdesk) | [Reddit](https://www.reddit.com/r/rustdesk) | [YouTube](https://www.youtube.com/@rustdesk)
+O projeto busca oferecer uma experiência de suporte remoto prática, com foco na edição Host para recebimento de conexões.
 
-[![RustDesk Server Pro](https://img.shields.io/badge/RustDesk%20Server%20Pro-Advanced%20Features-blue)](https://rustdesk.com/pricing.html)
+\<p align="center">
+&#x20; \<img src="res/icon.png" width="110" alt="Logo Quinze Remote">
+\</p>
 
-Yet another remote desktop solution, written in Rust. Works out of the box with no configuration required. You have full control of your data, with no concerns about security. You can use our rendezvous/relay server, [set up your own](https://rustdesk.com/server), or [write your own rendezvous/relay server](https://github.com/rustdesk/rustdesk-server-demo).
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Projeto-Quinze%20Automa%C3%A7%C3%A3o-222222?style=for-the-badge](https://img.shields.io/badge/Projeto-Quinze%20Automa%C3%A7%C3%A3o-222222?style=for-the-badge)" alt="Quinze Automação">
+&#x20; \<img src="[https://img.shields.io/badge/Plataforma-Windows%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Plataforma-Windows%20x64-0078D4?style=for-the-badge\&logo=windows\&logoColor=white)" alt="Windows x64">
+&#x20; \<img src="[https://img.shields.io/badge/Licen%C3%A7a-AGPL--3.0-green?style=for-the-badge](https://img.shields.io/badge/Licen%C3%A7a-AGPL--3.0-green?style=for-the-badge)" alt="AGPL-3.0">
+\</p>
 
-![image](https://user-images.githubusercontent.com/71636191/171661982-430285f0-2e12-4b1d-9957-4a58e375304d.png)
+---
 
-RustDesk welcomes contribution from everyone. See [CONTRIBUTING.md](docs/CONTRIBUTING.md) for help getting started.
+## Sobre o projeto
 
-[**FAQ**](https://github.com/rustdesk/rustdesk/wiki/FAQ)
+O Quinze Remote é uma versão personalizada do RustDesk, adaptada para atender à identidade e às necessidades da Quinze Automação.
 
-[**BINARY DOWNLOAD**](https://github.com/rustdesk/rustdesk/releases)
+Entre as modificações estão a personalização dos ícones e informações do aplicativo, ajustes na interface e a criação de uma edição Host, voltada ao recebimento de conexões remotas.
 
-[**NIGHTLY BUILD**](https://github.com/rustdesk/rustdesk/releases/tag/nightly)
+## Funcionalidades
 
-[<img src="https://f-droid.org/badge/get-it-on.png"
-    alt="Get it on F-Droid"
-    height="80">](https://f-droid.org/en/packages/com.carriez.flutter_hbb)
-[<img src="https://flathub.org/api/badge?svg&locale=en"
-    alt="Get it on Flathub"
-    height="80">](https://flathub.org/apps/com.rustdesk.RustDesk)
+- **Identidade visual própria:** nome, ícones e informações personalizadas.
+- **Edição Host:** configuração voltada ao recebimento de conexões remotas.
+- **Interface adaptada:** ajustes visuais para a experiência Quinze Remote.
+- **Versão portátil:** possibilidade de executar a aplicação sem o processo tradicional de instalação.
+- **Instalador Windows:** pacote de instalação personalizado.
+- **Código baseado em open source:** desenvolvido a partir do RustDesk.
 
-## Dependencies
+## Tecnologias utilizadas
 
-Desktop versions use Flutter or Sciter (deprecated) for GUI. This tutorial is for Sciter only, since it is easier and more friendly to start. Check out our [CI](https://github.com/rustdesk/rustdesk/blob/master/.github/workflows/flutter-build.yml) for building the Flutter version.
+| Tecnologia         | Aplicação                                     |
+| ------------------ | --------------------------------------------- |
+| Rust               | Núcleo e componentes de baixo nível           |
+| Flutter            | Interface da aplicação                        |
+| Dart               | Desenvolvimento da interface                  |
+| C++                | Bootstrap do instalador Windows               |
+| Python             | Automação e configuração do processo de build |
+| Inno Setup         | Criação do instalador                         |
+| Windows SDK / MSVC | Compilação dos componentes para Windows       |
 
-Please download Sciter dynamic library yourself.
+## Plataforma
 
-[Windows](https://raw.githubusercontent.com/c-smile/sciter-sdk/master/bin.win/x64/sciter.dll) |
-[Linux](https://raw.githubusercontent.com/c-smile/sciter-sdk/master/bin.lnx/x64/libsciter-gtk.so) |
-[macOS](https://raw.githubusercontent.com/c-smile/sciter-sdk/master/bin.osx/libsciter.dylib)
+Atualmente, o foco desta personalização é:
 
-## Raw Steps to build
+- Windows 64 bits (x64).
 
-- Prepare your Rust development env and C++ build env
+## Compilação
 
-- Install [vcpkg](https://github.com/microsoft/vcpkg), and set `VCPKG_ROOT` env variable correctly
+O projeto utiliza o sistema de build do RustDesk, com adaptações para a edição Quinze Remote.
 
-  - Windows: vcpkg install libvpx:x64-windows-static libyuv:x64-windows-static opus:x64-windows-static aom:x64-windows-static
-  - Linux/macOS: vcpkg install libvpx libyuv opus aom
+Para selecionar a compilação da edição Host:
 
-- run `cargo run`
-
-## [Build](https://rustdesk.com/docs/en/dev/build/)
-
-## How to Build on Linux
-
-### Ubuntu 18 (Debian 10)
-
-```sh
-sudo apt install -y zip g++ gcc git curl wget nasm yasm libgtk-3-dev clang libxcb-randr0-dev libxdo-dev \
-        libxfixes-dev libxcb-shape0-dev libxcb-xfixes0-dev libasound2-dev libpulse-dev cmake make \
-        libclang-dev ninja-build libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
+```powershell
+python build.py --print-features --flutter --portable --host
 ```
 
-### openSUSE Tumbleweed
+Para iniciar o processo de compilação:
 
-```sh
-sudo zypper install gcc-c++ git curl wget nasm yasm gcc gtk3-devel clang libxcb-devel libXfixes-devel cmake alsa-lib-devel gstreamer-devel gstreamer-plugins-base-devel xdotool-devel
+```powershell
+python build.py --flutter --portable --host
 ```
 
-### Fedora 28 (CentOS 8)
+### Requisitos
 
-```sh
-sudo yum -y install gcc-c++ git curl wget nasm yasm gcc gtk3-devel clang libxcb-devel libxdo-devel libXfixes-devel pulseaudio-libs-devel cmake alsa-lib-devel gstreamer1-devel gstreamer1-plugins-base-devel
-```
+O ambiente de desenvolvimento deve possuir as ferramentas necessárias para compilar os componentes do projeto, incluindo:
 
-### Arch (Manjaro)
+- Rust e Cargo;
+- Flutter e Dart;
+- Visual Studio com ferramentas C++ para Windows;
+- Windows SDK;
+- Python 3.
 
-```sh
-sudo pacman -Syu --needed unzip git cmake gcc curl wget yasm nasm zip make pkg-config clang gtk3 xdotool libxcb libxfixes alsa-lib pipewire
-```
+As dependências adicionais devem seguir as instruções de compilação do projeto original.
 
-### Install vcpkg
+## Estrutura do projeto
 
-```sh
-git clone https://github.com/microsoft/vcpkg
-cd vcpkg
-git checkout 2023.04.15
-cd ..
-vcpkg/bootstrap-vcpkg.sh
-export VCPKG_ROOT=$HOME/vcpkg
-vcpkg/vcpkg install libvpx libyuv opus aom
-```
+O repositório mantém a estrutura baseada no RustDesk, com personalizações distribuídas entre os componentes principais:
 
-### Fix libvpx (For Fedora)
+- `src/` — componentes e integração em Rust.
+- `flutter/` — interface e recursos da aplicação.
+- `libs/` — bibliotecas e componentes auxiliares.
+- `res/` — recursos visuais e ícones.
+- `build.py` — configuração e automação da compilação.
+- `QuinzeRemote.iss` — configuração do instalador Windows.
+- `installer-bootstrap/` — código do inicializador do instalador.
 
-```sh
-cd vcpkg/buildtrees/libvpx/src
-cd *
-./configure
-sed -i 's/CFLAGS+=-I/CFLAGS+=-fPIC -I/g' Makefile
-sed -i 's/CXXFLAGS+=-I/CXXFLAGS+=-fPIC -I/g' Makefile
-make
-cp libvpx.a $HOME/vcpkg/installed/x64-linux/lib/
-cd
-```
+## Identidade Quinze
 
-### Build
+O Quinze Remote utiliza uma identidade visual própria, alinhada à marca **Quinze Automação**.
 
-```sh
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-source $HOME/.cargo/env
-git clone --recurse-submodules https://github.com/rustdesk/rustdesk
-cd rustdesk
-mkdir -p target/debug
-wget https://raw.githubusercontent.com/c-smile/sciter-sdk/master/bin.lnx/x64/libsciter-gtk.so
-mv libsciter-gtk.so target/debug
-VCPKG_ROOT=$HOME/vcpkg cargo run
-```
+A personalização contempla:
 
-## How to build with Docker
+- Nome e ícones da aplicação;
+- Identificação do fabricante;
+- Informações do executável;
+- Elementos visuais da interface.
 
-Begin by cloning the repository and building the Docker container:
+## Licença
 
-```sh
-git clone https://github.com/rustdesk/rustdesk
-cd rustdesk
-git submodule update --init --recursive
-docker build -t "rustdesk-builder" .
-```
+O Quinze Remote é baseado no projeto [RustDesk](https://github.com/rustdesk/rustdesk) e mantém a licença **GNU Affero General Public License v3.0 (AGPL-3.0)**.
 
-Then, each time you need to build the application, run the following command:
+Consulte o arquivo [`LICENCE`](LICENCE) para acessar o texto completo da licença.
 
-```sh
-docker run --rm -it -v $PWD:/home/user/rustdesk -v rustdesk-git-cache:/home/user/.cargo/git -v rustdesk-registry-cache:/home/user/.cargo/registry -e PUID="$(id -u)" -e PGID="$(id -g)" rustdesk-builder
-```
+A distribuição e as modificações devem respeitar os termos da licença original e as obrigações aplicáveis aos componentes utilizados.
 
-Note that the first build may take longer before dependencies are cached, subsequent builds will be faster. Additionally, if you need to specify different arguments to the build command, you may do so at the end of the command in the `<OPTIONAL-ARGS>` position. For instance, if you wanted to build an optimized release version, you would run the command above followed by `--release`. The resulting executable will be available in the target folder on your system, and can be run with:
+## Créditos
 
-```sh
-target/debug/rustdesk
-```
+Este projeto utiliza como base o trabalho da comunidade RustDesk.
 
-Or, if you're running a release executable:
+- **Projeto original:** [RustDesk](https://github.com/rustdesk/rustdesk)
+- **Personalização e desenvolvimento:** [Quinze Automação](https://github.com/LucrecioZ)
 
-```sh
-target/release/rustdesk
-```
+---
 
-Please ensure that you run these commands from the root of the RustDesk repository, or the application may not find the required resources. Also note that other cargo subcommands such as `install` or `run` are not currently supported via this method as they would install or run the program inside the container instead of the host.
-
-## File Structure
-
-- **[libs/hbb_common](https://github.com/rustdesk/hbb_common)**: video codec, config, tcp/udp wrapper, and some other utility functions shared with the server
-- **[libs/base](https://github.com/rustdesk/rustdesk/tree/master/libs/base)**: protobuf, fs functions for file transfer, keyboard and platform code used only by this app
-- **[libs/scrap](https://github.com/rustdesk/rustdesk/tree/master/libs/scrap)**: screen capture
-- **[libs/enigo](https://github.com/rustdesk/rustdesk/tree/master/libs/enigo)**: platform specific keyboard/mouse control
-- **[libs/clipboard](https://github.com/rustdesk/rustdesk/tree/master/libs/clipboard)**: file copy and paste implementation for Windows, Linux, macOS.
-- **[src/ui](https://github.com/rustdesk/rustdesk/tree/master/src/ui)**: obsolete Sciter UI (deprecated)
-- **[src/server](https://github.com/rustdesk/rustdesk/tree/master/src/server)**: audio/clipboard/input/video services, and network connections
-- **[src/client.rs](https://github.com/rustdesk/rustdesk/tree/master/src/client.rs)**: start a peer connection
-- **[src/rendezvous_mediator.rs](https://github.com/rustdesk/rustdesk/tree/master/src/rendezvous_mediator.rs)**: Communicate with [rustdesk-server](https://github.com/rustdesk/rustdesk-server), wait for remote direct (TCP hole punching) or relayed connection
-- **[src/platform](https://github.com/rustdesk/rustdesk/tree/master/src/platform)**: platform specific code
-- **[flutter](https://github.com/rustdesk/rustdesk/tree/master/flutter)**: Flutter code for desktop and mobile
-
-## Screenshots
-
-![Connection Manager](https://github.com/rustdesk/rustdesk/assets/28412477/db82d4e7-c4bc-4823-8e6f-6af7eadf7651)
-
-![Connected to a Windows PC](https://github.com/rustdesk/rustdesk/assets/28412477/9baa91e9-3362-4d06-aa1a-7518edcbd7ea)
-
-![File Transfer](https://github.com/rustdesk/rustdesk/assets/28412477/39511ad3-aa9a-4f8c-8947-1cce286a46ad)
-
-![TCP Tunneling](https://github.com/rustdesk/rustdesk/assets/28412477/78e8708f-e87e-4570-8373-1360033ea6c5)
-
+\<p align="center">   \<strong>QUINZE AUTOMAÇÃO\</strong>\<br>   \<sub>Quinze Remote — Projeto independente baseado no RustDesk.\</sub> \</p>
